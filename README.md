@@ -17,7 +17,7 @@
 
 ### Focus & Architecture
 
-I lead **Vantages Applied AI SRL** (Brussels, Belgium), building verifiable governance evidence infrastructure for AI deployers, platform teams, and accredited audit chambers across **EU AI Act**, **US NIST AI RMF**, and **ISO/IEC 42001**.
+I lead **Vantages Applied AI** (Belgium), building verifiable governance evidence infrastructure for AI deployers, platform teams, and accredited audit chambers across **EU AI Act**, **US NIST AI RMF**, and **ISO/IEC 42001**.
 
 - **Core Principle:** *"Your AI can write. Only a human can publish. A license to run AI that revokes itself."*
 - **Edge & CMS Stack:** **EmDash CMS** (`Astro` + **Cloudflare Kumo UI**) syndicated across 4 root domains and 8 headless technical Workers (`D1`, `R2`, `Durable Objects`, `AI Gateway`, `x402` M2M metering).
