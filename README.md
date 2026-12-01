@@ -1,64 +1,62 @@
 <div align="center">
-  <h1 align="center">Hi, I'm Ioan Ciprian Popa 👋</h1>
-  <h3 align="center">Frelancer Developer for AI Apps Studio</h3>
+  <h1>Ioan Ciprian Popa</h1>
+  <h3>Managing Partner &amp; Chief Compliance Architect at <a href="https://github.com/vantages-ai">Vantages Applied AI</a></h3>
+  <p>
+    Architecting <b>Vantages Sovereign OS (VOS)</b> &amp; <b>Acta CMS</b> -- continuous AI governance evidence infrastructure, self-revoking Living Passports, and Edge MCP clearinghouses built on Cloudflare Workers, EmDash CMS, and Post-Quantum Cryptography.
+  </p>
+  <p>
+    <a href="https://vantages.app"><img src="https://img.shields.io/badge/Platform-vantages.app-f6821f?style=flat-square" alt="vantages.app"/></a>
+    <a href="https://aiacts.app"><img src="https://img.shields.io/badge/Scanner-aiacts.app-111827?style=flat-square" alt="aiacts.app"/></a>
+    <a href="https://governances.app"><img src="https://img.shields.io/badge/Knowledge-governances.app-111827?style=flat-square" alt="governances.app"/></a>
+    <a href="https://insureai.app"><img src="https://img.shields.io/badge/Risk-insureai.app-111827?style=flat-square" alt="insureai.app"/></a>
+    <a href="https://proof.vantages.app"><img src="https://img.shields.io/badge/Verifier-proof.vantages.app-111827?style=flat-square" alt="proof.vantages.app"/></a>
+  </p>
 </div>
 
 ---
 
-### 👨‍💻 About Me
+### Focus & Architecture
 
-I am a forward-thinking **AI Apps Developer** specializing in bridging the gap between mobile/web applications and cutting-edge artificial intelligence. My core value is implementing the "smart" layer of your application, transforming standard apps into intelligent, next-generation user experiences.
+I lead **Vantages Applied AI SRL** (Brussels, Belgium), building verifiable governance evidence infrastructure for AI deployers, platform teams, and accredited audit chambers across **EU AI Act**, **US NIST AI RMF**, and **ISO/IEC 42001**.
 
-Honesty, clarity, and a passion for exploring the practical applications of **Generative AI** define my work. I am the founder of **AI Apps Studio**, where I build custom AI solutions for clients.
-
----
-
-### 🚀 What I Do
-
-|                                                              |                                                              |                                                              |
-| :----------------------------------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: |
-|          **🤖 AI Android App Development**           |           **🌐 AI Web App Development**            |         **📈 AI-Powered Digital Marketing**          |
-| I build native Android apps with a solid foundation in Kotlin and Jetpack Compose, specializing in integrating **Gemini API** and **Vertex AI** to create intelligent, conversational features. | I create high-performance Web Applications and PWAs, integrating AI APIs like Gemini and ChatGPT for intelligent features, all powered by scalable backends like Firebase. | I leverage LLMs and AI tools for in-depth market analysis, accelerated content production, and SEO optimization to create data-driven `AI Marketing` campaigns. |
+- **Core Principle:** *"Your AI can write. Only a human can publish. A license to run AI that revokes itself."*
+- **Edge & CMS Stack:** **EmDash CMS** (`Astro` + **Cloudflare Kumo UI**) syndicated across 4 root domains and 8 headless technical Workers (`D1`, `R2`, `Durable Objects`, `AI Gateway`, `x402` M2M metering).
+- **Cryptographic Proof Chain:** RFC 8785 Canonical JSON (JCS) digests, `Ed25519 + NIST FIPS 204 ML-DSA-65` dual signatures, Article 14 four-eyes human oversight (`Role >= 40`), and fail-closed runtime drift enforcement (`VOIDED_ON_DRIFT`).
+- **Agentic Interoperability:** Classic MCP (`mcp.aiacts.app`), **WebMCP**, and **SEP-1865 MCP Apps** paired with `Role.CONTRIBUTOR = 20` draft-only agent guardrails.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### Open-Source & Public Registry Work (`@vantages-ai`)
 
-My expertise covers the full stack required for modern `AI App Development`:
+| Surface | Role | Link |
+| :--- | :--- | :--- |
+| **`vantages-ai/governance-evidence`** | Open-source AI system evidence dossier template (`agent.json`, `gbom.json`, `.well-known/poppy.json`, `checks 7/7` CI) | [GitHub Template](https://github.com/vantages-ai/governance-evidence) |
+| **`@vantages/acta-seals`** | First-party EmDash Store registry plugin (`r_wrlaqngqttpwu6wv`) implementing **Acta Gate** & self-revoking Living Seals | [EmDash Store](https://vantages.app/plugins/acta-seals) |
+| **Master Sigil Showcase** | Live governed software dossiers and dynamic edge SVG sigil verification | [vantages.app/showcase](https://vantages.app/showcase) |
+| **1-Click AI Readiness Scan** | Instant endpoint diagnostic across jurisdictions and 60 regulation-mapped Cookbook recipes | [aiacts.app/scan](https://aiacts.app/scan) |
 
-**AI & Machine Learning:**
+---
+
+### Engineering Stack
+
 <p>
-    <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=google-gemini&logoColor=white" alt="Gemini API"/>
-    <img src="https://img.shields.io/badge/Vertex_AI-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="Vertex AI"/>
-    <img src="https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
-    <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-    <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-    <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-learn"/>
-</p>
-
-**Mobile & Web Development:**
-<p>
-    <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
-    <img src="https://img.shields.io/badge/Android_SDK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android SDK"/>
-    <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React"/>
-    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-</p>
-
-**Backend & Cloud:**
-<p>
-    <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
-    <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="Google Cloud"/>
+  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare Workers"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Astro"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=google-gemini&logoColor=white" alt="Gemini API"/>
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="Google Cloud"/>
+  <img src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Native"/>
 </p>
 
 ---
 
-### 🏢 My AI Studio
+### Applied Generative AI & Multimodal Lab (`@ai-Apps-Studio`)
 
-I manage my main projects under my creative brand, **ai-Apps-Studio**. This is where I build and scale complex, full-stack AI applications.
+Earlier multimodal, React Native / Expo, and Firebase generative creative suite R&D -- including **Montestory** -- lives under [`github.com/ai-Apps-Studio`](https://github.com/ai-Apps-Studio).
 
 ---
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ai-Apps-coder&show_icons=true&theme=dracula&include_all_commits=true" alt="ai-Apps-coder's GitHub stats" />
-</div>
+> **Attestation Boundary:** VOS and Acta CMS support AI governance evidence and audit-readiness workflows; they do not provide legal advice or replace qualified human oversight. Contact: `hello@vantages.app`.
