@@ -6,10 +6,10 @@
   </p>
   <p>
     <a href="https://vantages.app"><img src="https://img.shields.io/badge/Platform-vantages.app-f6821f?style=flat-square" alt="vantages.app"/></a>
-    <a href="https://aiacts.app"><img src="https://img.shields.io/badge/Scanner-aiacts.app-111827?style=flat-square" alt="aiacts.app"/></a>
-    <a href="https://governances.app"><img src="https://img.shields.io/badge/Knowledge-governances.app-111827?style=flat-square" alt="governances.app"/></a>
-    <a href="https://insureai.app"><img src="https://img.shields.io/badge/Risk-insureai.app-111827?style=flat-square" alt="insureai.app"/></a>
-    <a href="https://proof.vantages.app"><img src="https://img.shields.io/badge/Verifier-proof.vantages.app-111827?style=flat-square" alt="proof.vantages.app"/></a>
+    <a href="https://vantages.app/scan"><img src="https://img.shields.io/badge/Scanner-%2Fscan-111827?style=flat-square" alt="vantages.app/scan"/></a>
+    <a href="https://vantages.app/showcase"><img src="https://img.shields.io/badge/Showcase-%2Fshowcase-111827?style=flat-square" alt="vantages.app/showcase"/></a>
+    <a href="https://vantages.app/plugins/acta-seals"><img src="https://img.shields.io/badge/EmDash_Store-%40vantages%2Facta--seals-111827?style=flat-square" alt="acta-seals"/></a>
+    <a href="https://vantages.app/governance"><img src="https://img.shields.io/badge/Ledger-%2Fgovernance-111827?style=flat-square" alt="vantages.app/governance"/></a>
   </p>
 </div>
 
@@ -20,7 +20,7 @@
 I lead **Vantages Applied AI** (Belgium), building verifiable governance evidence infrastructure for AI deployers, platform teams, and accredited audit chambers across **EU AI Act**, **US NIST AI RMF**, and **ISO/IEC 42001**.
 
 - **Core Principle:** *"Your AI can write. Only a human can publish. A license to run AI that revokes itself."*
-- **Edge & CMS Stack:** **EmDash CMS** (`Astro` + **Cloudflare Kumo UI**) syndicated across 4 root domains and 8 headless technical Workers (`D1`, `R2`, `Durable Objects`, `AI Gateway`, `x402` M2M metering).
+- **Single EmDash CMS Origin & Edge Stack:** **EmDash CMS** (`Astro` + **Cloudflare Kumo UI**) anchored on **`https://vantages.app`** with headless API/MCP/verifier Workers (`D1`, `R2`, `Durable Objects`, `AI Gateway`, `x402` M2M metering).
 - **Cryptographic Proof Chain:** RFC 8785 Canonical JSON (JCS) digests, `Ed25519 + NIST FIPS 204 ML-DSA-65` dual signatures, Article 14 four-eyes human oversight (`Role >= 40`), and fail-closed runtime drift enforcement (`VOIDED_ON_DRIFT`).
 - **Agentic Interoperability:** Classic MCP (`mcp.aiacts.app`), **WebMCP**, and **SEP-1865 MCP Apps** paired with `Role.CONTRIBUTOR = 20` draft-only agent guardrails.
 
@@ -33,7 +33,7 @@ I lead **Vantages Applied AI** (Belgium), building verifiable governance evidenc
 | **`vantages-ai/governance-evidence`** | Open-source AI system evidence dossier template (`agent.json`, `gbom.json`, `.well-known/poppy.json`, `checks 7/7` CI) | [GitHub Template](https://github.com/vantages-ai/governance-evidence) |
 | **`@vantages/acta-seals`** | First-party EmDash Store registry plugin (`r_wrlaqngqttpwu6wv`) implementing **Acta Gate** & self-revoking Living Seals | [EmDash Store](https://vantages.app/plugins/acta-seals) |
 | **Master Sigil Showcase** | Live governed software dossiers and dynamic edge SVG sigil verification | [vantages.app/showcase](https://vantages.app/showcase) |
-| **1-Click AI Readiness Scan** | Instant endpoint diagnostic across jurisdictions and 60 regulation-mapped Cookbook recipes | [aiacts.app/scan](https://aiacts.app/scan) |
+| **1-Click AI Readiness Scan** | Instant endpoint diagnostic across jurisdictions and 60 regulation-mapped Cookbook recipes | [vantages.app/scan](https://vantages.app/scan) |
 
 ---
 
